@@ -17,7 +17,7 @@ if not GROQ_KEY:
     st.stop()
 
 client = Groq(api_key=GROQ_KEY)
-SELECTED_MODEL = "llama-3.3-70b-versatile"
+SELECTED_MODEL = "openai/gpt-oss-20b"
 
 # تهيئة المتغيرات في الـ session_state لمنع الأخطاء عند إعادة التشغيل
 if 'file_processed' not in st.session_state:
