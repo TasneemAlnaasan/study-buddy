@@ -22,7 +22,7 @@ An AI-powered study assistant that helps students learn smarter.
 
 ## 🛠️ Built With
 - **Streamlit** — User Interface
-- **Groq + LLaMA 3** — AI Model
+- **Groq + openai/gpt-oss-20b** — AI Model
 - **gTTS** — Text to Speech
 - **Docker** — Deployment
 
